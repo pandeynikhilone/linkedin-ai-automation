@@ -1346,6 +1346,58 @@ def source_grounded_fallback(topic):
             ],
         }
 
+    if topic == "Generating an admit card after payment in TechFest":
+        return {
+            "topic": topic,
+            "post": (
+                "TechFest lists an admit card after successful payment as part of its registration flow. "
+                "That detail matters because the student journey does not end when the registration form is submitted.\n\n"
+                "The documented sequence includes registration, choosing an event, a manual payment option with an organized summary, "
+                "and an admit card after payment succeeds. I’m describing only what the project README records, not adding assumptions "
+                "about QR codes, email delivery, or automated payment processing.\n\n"
+                "This project reminds me to think through what a user needs at each stage, not just how to collect the initial details."
+            ),
+            "hashtags": ["WebDevelopment", "FrontendDevelopment", "StudentProjects", "MCAStudent"],
+            "video_title": "Generating an Admit Card After Payment in TechFest",
+            "slides": [
+                {
+                    "title": "Registration Continues After Payment",
+                    "body": "The TechFest README lists an admit card after successful payment.",
+                    "visual_type": "form",
+                    "layout": "hero",
+                    "visual_labels": ["Student registration", "Payment status", "Admit card"],
+                },
+                {
+                    "title": "Follow The Registration Sequence",
+                    "body": "Students register, choose an event, and complete the documented payment step.",
+                    "visual_type": "flow",
+                    "layout": "process",
+                    "visual_labels": ["Registration", "Event selection", "Manual payment"],
+                },
+                {
+                    "title": "Connect Payment To The Next Step",
+                    "body": "The project lists an admit card after successful payment.",
+                    "visual_type": "checklist",
+                    "layout": "split",
+                    "visual_labels": ["Payment succeeds", "Next step", "Admit card"],
+                },
+                {
+                    "title": "Keep Feature Claims Accurate",
+                    "body": "The README does not document QR codes, email delivery, or a payment gateway.",
+                    "visual_type": "code",
+                    "layout": "editorial",
+                    "visual_labels": ["Documented feature", "No invented details", "Clear scope"],
+                },
+                {
+                    "title": "Think Beyond The Form",
+                    "body": "A good registration flow considers what students need after submitting details.",
+                    "visual_type": "learning",
+                    "layout": "closing",
+                    "visual_labels": ["Student journey", "Next step", "User clarity"],
+                },
+            ],
+        }
+
     if topic != "Replacing hardcoded chart values with JSON-driven data":
         raise RuntimeError("No deterministic fallback is defined for this topic.")
     return {
@@ -1752,6 +1804,9 @@ Return only JSON with topic, post, hashtags, video_title, and slides.
     elif topic == "Making manual payment details clearer in TechFest":
         data = source_grounded_fallback(topic)
         print("Using deterministic, source-grounded Day 24 content without depending on Gemini availability.")
+    elif topic == "Generating an admit card after payment in TechFest":
+        data = source_grounded_fallback(topic)
+        print("Using deterministic, source-grounded Day 25 content without depending on Gemini availability.")
     else:
         api_key = os.getenv("GEMINI_API_KEY")
         if not api_key:
@@ -1786,6 +1841,7 @@ Return only JSON with topic, post, hashtags, video_title, and slides.
         "Why the TechFest site was built as an alternative to Google Forms",
         "Helping students browse and choose a TechFest event",
         "Making manual payment details clearer in TechFest",
+        "Generating an admit card after payment in TechFest",
             }
             if topic not in fallback_topics:
                 raise
@@ -1828,6 +1884,7 @@ Return only JSON with topic, post, hashtags, video_title, and slides.
         "Why the TechFest site was built as an alternative to Google Forms",
         "Helping students browse and choose a TechFest event",
         "Making manual payment details clearer in TechFest",
+        "Generating an admit card after payment in TechFest",
         }
         if topic in fallback_topics and not (custom_binary_search or custom_java_polymorphism):
             print(
