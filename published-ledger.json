@@ -418,6 +418,15 @@
       "published_at": "2026-11-20T17:29:12+05:30",
       "post_id": "urn:li:ugcPost:7529513674496020480",
       "video_urn": "urn:li:video:D5610AQHYWUxgZ-aGzA"
+    },
+    "2026-12-03-request-83": {
+      "status": "publishing",
+      "started_at": "2026-12-03T21:35:00+05:30",
+      "topic": "Generating an admit card after payment in TechFest",
+      "video_sha256": "701505d0c2ade556f4096db5150a7fba809184d4c72ed24385686d1114d3209e",
+      "video_size_bytes": 59319731,
+      "video_dimensions": "1080x1350",
+      "note": "Reserved before upload to prevent duplicate daily posts."
     }
   }
 }
