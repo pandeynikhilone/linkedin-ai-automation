@@ -430,6 +430,15 @@
       "published_at": "2026-12-03T21:35:23+05:30",
       "post_id": "urn:li:ugcPost:7534286670570037248",
       "video_urn": "urn:li:video:D5610AQGbwxSLeUcVBg"
+    },
+    "2026-12-13-request-84": {
+      "status": "publishing",
+      "started_at": "2026-12-13T15:01:44+05:30",
+      "topic": "The actual stack behind the TechFest registration project",
+      "video_sha256": "13b1b82b84a853672beb9c36d2a03f504545903af4430314550e008e9879a06e",
+      "video_size_bytes": 59319730,
+      "video_dimensions": "1080x1350",
+      "note": "Reserved before upload to prevent duplicate daily posts."
     }
   }
 }
