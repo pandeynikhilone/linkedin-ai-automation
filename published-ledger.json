@@ -440,6 +440,15 @@
       "video_dimensions": "1080x1350",
       "note": "Workflow failed after reserving the date. Inspect LinkedIn before retrying.",
       "error_type": "RuntimeError"
+    },
+    "2026-12-18": {
+      "status": "publishing",
+      "started_at": "2026-12-18T15:25:47+05:30",
+      "topic": "The actual stack behind the TechFest registration project",
+      "video_sha256": "1692932dc2cb8d359ef2abf21d838f070e5b1c6c50eae1e609e9708aacde9abc",
+      "video_size_bytes": 59319731,
+      "video_dimensions": "1080x1350",
+      "note": "Reserved before upload to prevent duplicate daily posts."
     }
   }
 }
